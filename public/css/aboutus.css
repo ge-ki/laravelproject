@@ -1,0 +1,56 @@
+.div412 {
+  position: relative;
+}
+
+.div45 {
+  position: absolute;
+  top: 205px;
+  left: 80px;
+  z-index: 10;
+  color: red;
+  background-color: white;
+  padding: 8px;
+  font-size: 10px;
+  font-weight: bold;
+
+  margin-top: 0;
+  margin-left: 0;
+}
+.about-text {
+  width: 500px;
+  color: #7f7f7f;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  line-height: 1.55;
+  margin-top: 16px;
+}
+
+.about-text p {
+  margin: 0 0 18px 0;
+}
+.diva1{
+    display: flex;
+}
+.sectiona1{
+    margin-top: 70px;
+    margin-left: 213px;
+}
+.diva3{
+    margin-bottom: 5px;
+}
+.diva4{
+    margin-left:25px ;
+}
+.imga1{
+    width: 300px;
+    height: 230px;
+}
+.about-link {
+  text-decoration: none;
+  color: inherit;
+  display: inline-block;
+}
+
+.about-link .div3422 {
+  cursor: pointer;
+}

@@ -1,0 +1,101 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: poppins, sans-serif;
+}
+header{
+    text-decoration: none;
+    
+}
+
+body {
+	font-size: 20px; 
+	font-family: 'Montser1rat', sans-serif;
+}
+.divcm{
+    display:flex;
+         color:#3c096c;
+         font-size:17px;
+
+}
+.h11112{
+    font-size:12px;
+     color:#3c096c;
+          padding-top:0px;
+          margin: 0;
+
+}
+.div311112{
+            display: flex;
+            margin-bottom:5px;
+            color:#3c096c;
+            font-size:17px;
+
+}
+.div311113{
+            display: flex;
+            margin-bottom:18px;
+            margin-top:5px;
+
+}
+.divcm .div311113 {
+    margin-bottom: 0px;
+}
+
+.div311112,
+.div311113 {
+    display: flex;
+    align-items: center;
+    margin: 0 0 10px 0;
+    padding: 0;
+}
+
+.divcm {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    color: #3c096c;
+    font-size: 17px;
+}
+
+.h11112,
+.h144 {
+    margin: 0;
+    padding: 0;
+    line-height: 1.1;
+}
+
+.divcm .div311113 {
+    margin: 5;
+}
+
+.edit-btn123 {
+
+  color: black;
+  border: 1px solid #e73f3f;
+  background: transparent;
+  cursor: pointer;
+  font-size: 12px;
+  margin-top:0px;
+  gap: 10px;
+  margin-bottom: -10px;
+  padding: 0px 0px;
+  margin-top: -100px;
+}
+.h1444{
+   margin-left:13px;
+    font-size:11px;
+    font-weight:lighter;
+    color:black;
+ 
+}
+.divcm {
+    display: flex;
+    align-items: center;
+    gap: -2px;
+}
+.divbtn{
+    margin-top: -30px;
+}

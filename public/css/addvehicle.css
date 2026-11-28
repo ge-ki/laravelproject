@@ -1,0 +1,67 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: poppins, sans-serif;
+}
+header{
+    text-decoration: none;
+    
+}
+
+body {
+	font-size: 20px; 
+	font-family: 'Montser1rat', sans-serif;
+}
+ .input10{
+      width: 450px;
+    height: 37px;
+    font-size:10px;
+    font-style: italic;
+    padding-left:9px;
+    padding-top:20px;
+    padding-bottom:20px;
+
+    
+  border: 2px solid #eeeeee;
+ }
+  .div59{
+    margin-top:40px;
+    margin-bottom: 20px;
+ } 
+ .div511{
+  
+  margin-bottom: 20px;
+  
+ }
+ .divmain1{
+    background-color:
+#f1f5f9;
+margin-left:100px;
+  padding: 0px 0px 100px 0px;
+margin-right: 500px;
+ }
+
+ .div57 {
+    position: relative;
+}
+
+.close-y {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    border: none;
+    background: transparent;
+    color: red;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-y:hover {
+    color: darkred;
+}
+.section8{
+  margin-top: 40px;
+  margin-left: 100px;
+}

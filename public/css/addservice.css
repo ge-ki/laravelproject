@@ -1,0 +1,157 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: poppins, sans-serif;
+}
+header{
+    text-decoration: none;
+    
+}
+
+body {
+	font-size: 20px; 
+	font-family: 'Montser1rat', sans-serif;
+}
+.hs1{
+    font-size: 12px;
+    color: #696565;
+    font-weight: lighter;
+
+}
+.divsm{
+    margin-bottom: 7px;
+}
+.divsm1{
+    margin-bottom: 30px;
+}
+
+
+
+
+  .td1 {
+    width: 300px;
+    height: 40px;
+  }
+  .divsm2{
+    display: flex;
+      width: 800px;
+      justify-content: space-between;
+          min-height: 77px;
+
+  background-color: white;
+  border: 0.4px solid  rgb(234, 226, 226);
+   
+  }
+  .divsm24{
+    display: flex;
+   /* margin-left: 715px;*/
+    margin-top: 30px;
+  }
+  .divsm25{
+    margin-right: 18px;
+ }
+ .h41{
+    font-size:18px;
+        color:#3c096c;
+
+ }
+ .divsm22{
+    margin-left: 15px;
+    margin-top:15px;
+    margin-bottom: 5px;
+ }
+ .h42{
+        color: #696565;
+            font-size: 13px;
+
+ }
+ .divsm23{
+      margin-left: 15px;
+    
+ }
+ .divmain{
+    background-color:
+#f1f5f9;
+margin-left:-105px;
+  padding: 0px 0px 200px 75px;
+  margin-top: -50px;
+  padding-right: 60px;
+      min-height:175vh;
+
+ }
+ 
+ .div55{
+    margin-top: 5px;
+ }
+ .div56{
+    width: 800px;
+  height: 450px;
+  background-color: white;
+  border: 0.4px solid  rgb(234, 226, 226);
+  margin-top: 15px;
+
+  
+ }
+ .div57{
+    margin-left: 33px;
+    margin-top: 33px;
+ }
+ .div58{
+    margin-top:40px;
+    margin-bottom: 20px;
+ }
+ .input8{
+      width: 700px;
+    height: 37px;
+    font-size:10px;
+    font-style: italic;
+    padding-left:9px;
+    
+  border: 2px solid #eeeeee;
+ }
+  .input5{
+      width: 700px;
+    height: 200px;
+    font-size:10px;
+    font-style: italic;
+    padding-left:9px;
+    padding-top:13px;
+    padding-bottom: 150px;
+      border: 2px solid #eeeeee;
+
+ }
+ .btn12{
+    display: block;
+      padding:17px 30px;
+background-color: red;
+color: white;
+font-size:9px;
+border-radius: 0;
+  border: none;
+  font-weight:bold;
+  margin-top: 30px;
+ }
+.divse{
+    margin-top:30px
+}
+.divmain1{
+    padding-top:30px;
+    padding-left:-20px;
+    padding-right: 20px;
+    min-height: auto;
+
+}
+.divsm21 {
+    flex: 1;
+    min-width: 0;
+}
+
+.divsm24 {
+    flex-shrink: 0;
+}
+.service-checkbox {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+}

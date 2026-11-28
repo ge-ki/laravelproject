@@ -1,0 +1,68 @@
+.section71{
+    background-image:url('Images/image33.jpg');
+    background-image: url('/Images/image33.jpg');
+      background-size: cover;
+    background-position: center;
+  background-repeat: no-repeat;
+
+  width: 100%;
+  height: 240px; /* Adjust height as needed */
+  color: white;
+}
+.divc{
+    padding-top: 80px;
+    padding-left: 220px;
+}
+.divc2{
+    display: flex;
+    padding-top: 10px;
+    margin-left: -10px;
+}
+.h61{
+    color: red;
+    font-size: 10px;
+    font-weight: lighter;
+}
+.h62{
+    color: white;
+    font-size: 10px;
+    font-weight: lighter;
+}
+.divc3{
+    padding-left: 10px;
+}
+.divc4{
+    display: flex;
+}
+.section72{
+    margin-top: 40px;
+    margin-left: 220px;
+    margin-right: 50px;
+    margin-bottom: 46px;
+}
+.divc6{
+    margin-left: 120px;
+}
+.divc7{
+    margin-bottom: 20px;
+}
+.divc8{
+    margin-bottom: 5px;
+}
+.divc9{
+    margin-top: 30px;
+    display: flex;
+    margin-bottom: 10px;
+    padding-bottom:-30px;
+}
+.divc11{
+    margin-bottom: 5px;
+}
+.h4c4{
+color: #02153b;
+    font-size:15px;
+    font-weight: bold;
+}
+.divc10{
+    margin-right: 20px;
+}

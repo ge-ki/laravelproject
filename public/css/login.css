@@ -1,0 +1,24 @@
+.login{
+    margin-left: 235px;
+    margin-top: 50px;
+    margin-bottom: 60px;
+}
+.loginbutton{
+  width: 85px;
+  height: 40px;
+  background: #ff1717;
+  color: #ffffff;
+  border: none;
+  outline: none;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.footerlogin{
+  margin-bottom: 90px;
+}
+
+.loginbutton:hover {
+  background: #e60000;
+}

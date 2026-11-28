@@ -1,0 +1,66 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: poppins, sans-serif;
+}
+header{
+    text-decoration: none;
+    
+}
+
+body {
+	font-size: 20px; 
+	font-family: 'Montser1rat', sans-serif;
+}
+.div311111{
+            display: flex;
+            margin-bottom:30px;
+
+}
+.h11111{
+    font-size:23px;
+     color:#3c096c;
+     padding-top:5px;
+}
+.h1444{
+   margin-left:12px;
+    margin-top:17px;
+    font-size:11px;
+    font-weight:lighter;
+    color: #FF0000;
+ 
+}
+.employee-table {
+  width: 65%;
+  border-collapse: collapse;
+}
+
+.employee-table th,
+.employee-table td {
+  border: 0.1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+  font-size: 13px;
+}
+
+.employee-table th {
+  background-color: #f1eded;
+}
+
+
+.edit-btn,
+.delete-btn {
+  color: black;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+}
+.employee-table tbody tr:nth-child(odd) {
+  background-color: white;
+}
+
+.employee-table tbody tr:nth-child(even) {
+  background-color: #f1eded;
+}
