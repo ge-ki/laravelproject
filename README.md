@@ -33,13 +33,13 @@ The Garage Management System is a full-stack web application designed to simplif
 
 [▶️ Watch Full Video Demo](https://vimeo.com/1251456657)
 
-## 📈 Project Status
+ 📈 Project Status
 
 Completed.
 
-## 👩‍💻 Author
+ 👩‍💻 Author
 
-**Kidest Mohammed**
+Kidest Mohammed
 
 Full-Stack Web Developer | MSc in Software Engineering
 
