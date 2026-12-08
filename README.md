@@ -1,52 +1,48 @@
-# 👋 Hi, I'm Kidest Mohammed
+🚗 Garage Management System
 
-### Full-Stack Web Developer | React | Laravel | PHP | MySQL
+ 📌 Project Overview
 
-I'm a Full-Stack Web Developer with a Bachelor's and Master's degree in Software Engineering, specializing in building modern, responsive, and reliable web applications from frontend to backend.
+The Garage Management System is a full-stack web application designed to simplify and automate daily garage operations. It helps garage owners manage customers, vehicles, services, and administrative tasks through a centralized platform.
 
-I'm passionate about developing functional, user-friendly, and scalable applications that solve real-world business problems.
+ 🚀 Key Features
 
-## 💻 Technical Skills
+- User authentication and authorization
+- Admin dashboard
+- Customer management
+- Vehicle management
+- Service and repair management
+- CRUD operations
+- Search and filtering
+- Responsive user interface
 
-- **Frontend:** HTML5, CSS3, JavaScript, React
+ 💻 Technologies Used
+
+- **Frontend:** HTML, CSS, JavaScript
 - **Backend:** PHP, Laravel
 - **Database:** MySQL
-- **API Development:** REST APIs and API Integration
-- **Responsive Design:** Mobile, tablet, and desktop-friendly interfaces
-- **Web Development:** CRUD Operations, Authentication, Admin Dashboards
 - **Version Control:** Git & GitHub
-- **Maintenance:** Bug Fixing and Performance Optimization
 
-## 🚀 Projects & Development Experience
+ 🎯 Project Objectives
 
-- Garage Management Systems
-- Gym Management Systems
-- Business Websites
-- Full-Stack Web Applications
-- Admin Dashboards
-- Inventory and Management Systems
-- Product and E-commerce Websites
-- Custom Laravel Applications
-- React Frontend Applications
-- REST API Integrations
+- Reduce manual administrative work.
+- Improve garage operational efficiency.
+- Centralize business information.
+- Provide a user-friendly management interface.
 
-## 🎓 Education
+ 🎥 Project Demo
 
-- Master's Degree in Software Engineering
-- Bachelor's Degree in Software Engineering
+[▶️ Watch Full Video Demo](https://vimeo.com/1251456657)
 
-## 🌱 About Me
+## 📈 Project Status
 
-- Passionate about full-stack web development.
-- Focused on writing clean and maintainable code.
-- Continuously learning and improving my technical skills.
-- Committed to building practical solutions to real-world problems.
-- Open to freelance projects, remote job opportunities, and professional collaborations.
+Completed.
 
-## 🤝 Let's Connect
+## 👩‍💻 Author
 
-- 🌐 [Portfolio Website](https://kidestmohammedh.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/kidest-mohammed-756a64151)
-- 💻 [GitHub](https://github.com/ge-ki)
+**Kidest Mohammed**
 
-**Let's build something great together!**
+Full-Stack Web Developer | MSc in Software Engineering
+
+- [Portfolio Website](https://kidestmohammedh.com)
+- [LinkedIn](https://www.linkedin.com/in/kidest-mohammed-756a64151)
+- [GitHub](https://github.com/ge-ki)
